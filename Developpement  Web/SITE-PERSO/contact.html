@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Me contacter</h1>
+    <p>Brazzaville, République du Congo</p>
+    <p>Téléphone : <a href="tel:+242060000000">060000000</a></p>
+    <P>Courriel : <a href="mailto:colombe.odou@exemple.cg">colombe.odou@exemple.cg</a></P>
+    <p><a href="Index.html">← Retour à l'accueil</a></p>
+    <h2>Ecrivez-moi</h2>
+    <form action="mailto:colombe.odou@exemple.cg" method="post" enctype="text/plain">
+        <label for="nom">Votre nom</label>
+        <input id="nom" name="nom" type="text" required>
+
+        <label for="courriel">Votre courriel</label>
+        <input id="courriel" name="courriel" type="email" required>
+
+        <label for="objet">objet</label>
+        <select id="objet" name="objet">
+          <option>Proposition de stage</option>
+          <option>Projet Web</option>
+          <option>Autre</option>
+        </select>
+
+        <label for="message">Votre message</label>
+        <textarea id="message" name="message" rows="5" maxlength="500" required></textarea>
+
+        <label><input type="checkbox" name="copie"> Recevoir une copie</label>
+
+        <button type="submit">Envoyer</button>
+    </form>
+    <p><a href="Index.html">← Retour à l'accueil</a></p>
+</body>
+</html>
